@@ -4,7 +4,7 @@
 
 Lumina is a complete movie-discovery experience: browse 66 hand-picked titles, filter by genre, sort by rating and other signals, explore rich details in a modal, and keep a personal watchlist. Everything runs in the browser — no backend, no API keys, no runtime network calls.
 
-> **Repository:** [github.com/UjjawalCodes/lumina-cinema](https://github.com/UjjawalCodes/lumina-cinema)  
+> **Repository:** (https://github.com/kanika-069/lumina-cinema.git) 
 > **Live demo:** Not deployed yet. The project is ready to import into Vercel — see [Deploying to Vercel](#deploying-to-vercel).
 
 ![Lumina home page](docs/screenshots/home-desktop.webp)
