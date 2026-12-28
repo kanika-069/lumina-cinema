@@ -4,9 +4,8 @@
 
 Lumina is a complete movie-discovery experience: browse 66 hand-picked titles, filter by genre, sort by rating and other signals, explore rich details in a modal, and keep a personal watchlist. Everything runs in the browser — no backend, no API keys, no runtime network calls.
 
-> **Repository:** https://github.com/kanika-069/lumina-cinema.git 
-> **Live demo:** https://prj-red.vercel.app.
->  The project is ready to import into Vercel — see [Deploying to Vercel](#deploying-to-vercel).
+> **Repository:** [github.com/kanika-069/lumina-cinema](https://github.com/kanika-069/lumina-cinema)  
+> **Live demo:** [prj-red.vercel.app](https://prj-red.vercel.app)
 
 ![Lumina home page](docs/screenshots/home-desktop.webp)
 
@@ -84,7 +83,7 @@ The production bundle is roughly **396 kB JS (126 kB gzipped)** and **60 kB CSS 
 **Requirements:** Node.js `>= 22.12.0` and npm.
 
 ```bash
-git clone https://github.com/UjjawalCodes/lumina-cinema.git
+git clone https://github.com/kanika-069/lumina-cinema.git
 cd lumina-cinema
 npm install
 npm run dev
